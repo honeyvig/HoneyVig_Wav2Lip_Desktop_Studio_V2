@@ -1,0 +1,38 @@
+HONEYVIG WAV2LIP CHECKPOINT SETUP
+=================================
+
+Wav2Lip source + Python environment are installed under C:\Wav2Lip by the BAT installer.
+The actual lip-sync model checkpoint is NOT bundled in this project.
+
+Official upstream Wav2Lip model page:
+https://github.com/Rudrabha/Wav2Lip#non-commercial-open-source-version
+
+Official upstream Google Drive checkpoint folder:
+https://drive.google.com/drive/folders/153HLrqlBNxzZcHi17PEvP09kkAfzRshM?usp=share_link
+
+The upstream README also lists a Wav2Lip+GAN checkpoint:
+https://drive.google.com/file/d/15G3U08c8xsCkOqQxE38Z2XXDnPcOptNk/view?usp=share_link
+
+Download the model file you are permitted to use and place it here:
+C:\Wav2Lip\checkpoints\wav2lip_gan.pth
+
+If you downloaded the standard model instead, it may be named wav2lip.pth.
+In the desktop app, use the Model checkpoint Browse button to select that file.
+
+The installer downloads the SFD face-detector checkpoint automatically to:
+C:\Wav2Lip\repo\face_detection\detection\sfd\s3fd.pth
+
+IMPORTANT RIGHTS NOTICE
+-----------------------
+The upstream Wav2Lip open-source code and model checkpoints are limited to
+personal, research and non-commercial purposes. The upstream README expressly
+states commercial use is prohibited without contacting the rights holders.
+Do not use this open-source release for monetized blog videos, advertising,
+client work or other commercial output unless you obtain written permission.
+
+Rights holders listed upstream:
+rudrabha@synclabs.so
+prajwal@synclabs.so
+
+For commercial publishing, request permission or use a commercially licensed
+lip-sync service/model instead.

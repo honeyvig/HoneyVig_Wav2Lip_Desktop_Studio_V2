@@ -1,0 +1,16 @@
+{
+  "blog_url": "https://honeyvig.blogspot.com/",
+  "wav2lip_repo": "C:\\Wav2Lip\\repo",
+  "wav2lip_python": "C:\\Wav2Lip\\.venv\\Scripts\\python.exe",
+  "wav2lip_checkpoint": "C:\\Wav2Lip\\checkpoints\\wav2lip_gan.pth",
+  "sfd_checkpoint": "C:\\Wav2Lip\\repo\\face_detection\\detection\\sfd\\s3fd.pth",
+  "ffmpeg": "",
+  "work_dir": "C:\\Wav2Lip\\work",
+  "output_dir": "C:\\HoneyVig_TalkingVideos",
+  "presenter": "assets\\default_male_presenter.png",
+  "voice_id": "",
+  "voice_name": "",
+  "voice_rate": 165,
+  "pads_bottom": 20,
+  "resize_factor": 1
+}

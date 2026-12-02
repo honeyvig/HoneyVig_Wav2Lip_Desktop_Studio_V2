@@ -1,0 +1,11 @@
+# Compatibility set for the upstream Wav2Lip inference code on Python 3.12 / Windows x64.
+# Install torch and torchvision separately from the official PyTorch CPU wheel index.
+numpy==1.26.4
+scipy==1.12.0
+librosa==0.10.1
+numba==0.59.1
+opencv-python==4.9.0.80
+tqdm==4.66.4
+scikit-image==0.22.0
+soundfile==0.12.1
+Pillow==10.4.0

@@ -1,0 +1,33 @@
+HONEYVIG WAV2LIP DESKTOP STUDIO V2 - QUICK START
+================================================
+
+1. Extract this project to:
+   C:\HoneyVig_Wav2Lip_Desktop_Studio_V2
+
+2. Install Python 3.12 x64 if you do not already have it.
+   The Wav2Lip environment is separate from Python 3.15.
+
+3. Install FFmpeg and make sure ffmpeg.exe and ffprobe.exe are available on PATH.
+
+4. Double-click:
+   install_wav2lip_c_drive.bat
+   This installs the upstream source and a dedicated environment under C:\Wav2Lip.
+   Continue only if you accept the Wav2Lip non-commercial-use restriction.
+
+5. Download the main wav2lip_gan.pth checkpoint using the official link in:
+   CHECKPOINT_DOWNLOAD_GUIDE.txt
+   Save it as C:\Wav2Lip\checkpoints\wav2lip_gan.pth
+
+6. Double-click:
+   RUN_STUDIO.bat
+
+7. Fetch a Blogger post or type/paste narration, choose a presenter image/video,
+   generate narration or load an audio file, then click GENERATE WAV2LIP MP4 + SRT.
+
+Output folder by default:
+C:\HoneyVig_TalkingVideos
+
+IMPORTANT:
+The upstream open-source Wav2Lip checkpoint/code is restricted to personal,
+research and non-commercial use. Get written commercial permission before
+using it for monetized or client videos. See UPSTREAM_NOTICES.md and README.md.
